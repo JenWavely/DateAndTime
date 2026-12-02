@@ -1,0 +1,21 @@
+{
+  "name": "jennytimedate",
+  "version": "1.0.0",
+  "description": "A dependency-free date and time command-line tool",
+  "homepage": "https://github.com/JenWavely/DateAndTime#readme",
+  "bugs": {
+    "url": "https://github.com/JenWavely/DateAndTime/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JenWavely/DateAndTime.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  }
+}
